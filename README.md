@@ -24,17 +24,17 @@ Este repositorio reúne la estructura de contenidos teóricos y las prácticas a
 
 | Unidad / Tema | Práctica / Ejercicios |
 | :--- | :--- |
-| [**2.1. Funciones**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.1.%20Conceptos.md) | [2.1. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.1.%20Practica.md) |
-| [**2.2. Parámetros y Retorno**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.2.%20Conceptos.md) | [2.2. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.2.%20Practica.md) |
-| [**2.3. Ámbito de Variables**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.3.%20Conceptos.md) | [2.3. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.3.%20Practica.md) |
-| [**2.4. Listas y Tuplas**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.4.%20Conceptos.md) | [2.4. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.4.%20Practica.md) |
-| [**2.5. Diccionarios**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.5.%20Conceptos.md) | [2.5. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.5.%20Practica.md) |
-| [**2.6. Conjuntos (Sets)**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.6.%20Conceptos.md) | [2.6. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.6.%20Practica.md) |
-| [**2.7. Métodos de Cadenas**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.7.%20Conceptos.md) | [2.7. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.7.%20Practica.md) |
-| [**2.8. Comprensión de Listas**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.8.%20Conceptos.md) | [2.8. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.8.%20Practica.md) |
-| [**2.9. Funciones Lambda**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.9.%20Conceptos.md) | [2.9. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.9.%20Practica.md) |
-| [**2.10. Manejo de Excepciones**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.10.%20Conceptos.md) | [2.10. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.10.%20Practica.md) |
-| [**2.11. Recursividad e Iteradores**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.11.%20Conceptos.md) | [2.11. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.11.%20Practica.md) |
+| [**2.1. Funciones: Definición e Invocación Básica**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.1.%20Conceptos.md) | [2.1. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.1.%20Practica.md) |
+| [**2.2. Funciones con Parámetros**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.2.%20Conceptos.md) | [2.2. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.2.%20Practica.md) |
+| [**2.3. Funciones con Valores de Retorno (`return`)**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.3.%20Conceptos.md) | [2.3. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.3.%20Practica.md) |
+| [**2.4. Ámbito y Scope de Variables**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.4.%20Conceptos.md) | [2.4. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.4.%20Practica.md) |
+| [**2.5. Colecciones de Datos – Las Listas en Python**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.5.%20Conceptos.md) | [2.5. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.5.%20Practica.md) |
+| [**2.6. Colecciones de Datos – Las Tuplas en Python**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.6.%20Conceptos.md) | [2.6. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.6.%20Practica.md) |
+| [**2.7. Colecciones de Datos – Los Diccionarios en Python**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.7.%20Conceptos.md) | [2.7. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.7.%20Practica.md) |
+| [**2.8. Métodos Avanzados de Colecciones y Comprensión de Listas**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.8.%20Conceptos.md) | [2.8. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.8.%20Practica.md) |
+| [**2.9. Iteración Sincronizada con `zip()`**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.9.%20Conceptos.md) | [2.9. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.9.%20Practica.md) |
+| [**2.10. Iteración Indexada con `enumerate()`**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.10.%20Conceptos.md) | [2.10. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.10.%20Practica.md) |
+| [**2.11. Colecciones de Datos – Iteradores e Iterables**](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.11.%20Conceptos.md) | [2.11. Practica](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.11.%20Practica.md) |
 | **—** | [2.12. Practica Final](./RA2.%20Funciones,%20estructuras%20de%20datos%20y%20manejo%20de%20Colecciones/2.12.%20Practica%20Final.md) |
 
 ---
@@ -47,5 +47,3 @@ Este repositorio reúne la estructura de contenidos teóricos y las prácticas a
 | [**3.2. Módulos y Librerías Externas**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.2.%20Conceptos.md) | — |
 | [**3.3. Módulos Propios y Paquetes**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.3.%20Conceptos.md) | — |
 | **—**| [3.3. Practica Final FFEOE](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.3.%20Practica%20Final%20(FFEOE).md) |
-
-```
