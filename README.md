@@ -8,14 +8,14 @@ Este repositorio reúne la estructura de contenidos teóricos y las prácticas a
 
 | Unidad / Tema | Práctica / Ejercicios |
 | :--- | :--- |
-| [**1.0. Inicio**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.0.%20Inicio.md) | — |
-| [**1.1. Sintaxis Básica**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.1.%20Conceptos.md) | [1.1. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.1.%20Practica.md) |
-| [**1.2. Variables y Tipos**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.2.%20Conceptos.md) | [1.2. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.2.%20Practica.md) |
-| [**1.3. Operadores**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.3.%20Conceptos.md) | [1.3. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.3.%20Practica.md) |
-| [**1.4. Condicionales**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.4.%20Conceptos.md) | [1.4. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.4.%20Practica.md) |
-| [**1.5. Bucles**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.5.%20Conceptos.md) | [1.5. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.5.%20Practica.md) |
-| [**1.6. Buenas Prácticas (Estilo, Indentación y Documentación)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.6.%20Conceptos.md) | [1.6. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.6.%20Practica.md) |
-| [**1.7. Control de Flujo**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.7.%20Conceptos.md) | [1.7. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.7.%20Practica.md) |
+| [**1.0. Primeros pasos con Python e IntelliJ**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.0.%20Inicio.md) | — |
+| [**1.1. Variables, Tipos de Datos y Operadores Básicos**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.1.%20Conceptos.md) | [1.1. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.1.%20Practica.md) |
+| [**1.2. Operadores de Comparación y Lógicos**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.2.%20Conceptos.md) | [1.2. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.2.%20Practica.md) |
+| [**1.3. Estructuras Condicionales (`if...elif...else` y `match-case`)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.3.%20Conceptos.md) | [1.3. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.3.%20Practica.md) |
+| [**1.4. Bucles e Iteración Controlada (`for` y `while`)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.4.%20Conceptos.md) | [1.4. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.4.%20Practica.md) |
+| [**1.5. Control de Bucles (`break` y `continue`)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.5.%20Conceptos.md) | [1.5. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.5.%20Practica.md) |
+| [**1.6. Buenas Prácticas de Estilo, Indentación y Documentación (PEP 8 y PEP 257)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.6.%20Conceptos.md) | [1.6. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.6.%20Practica.md) |
+| [**1.7. Depuración de Código en el Entorno de Desarrollo (Teoría)**](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.7.%20Conceptos.md) | [1.7. Practica](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.7.%20Practica.md) |
 | **—** | [1.8. Practica Final](./RA1.%20Utiliza%20sintaxis%20b%C3%A1sica,%20estructuras%20de%20control%20y%20operadores%20en%20Python/1.8.%20Practica%20Final.md) |
 
 ---
@@ -43,7 +43,7 @@ Este repositorio reúne la estructura de contenidos teóricos y las prácticas a
 
 | Unidad / Tema | Práctica / Proyecto Evaluables |
 | :--- | :--- |
-| [**3.1. Persistencia de Ficheros**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.1.%20Conceptos.md) | — |
-| [**3.2. Módulos y Librerías Externas**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.2.%20Conceptos.md) | — |
-| [**3.3. Módulos Propios y Paquetes**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.3.%20Conceptos.md) | — |
+| [**3.1: Manejo de Ficheros - Lectura, Escritura y Manejo de Excepciones**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.1.%20Conceptos.md) | — |
+| [**3.2: Módulos Estándar (os, sys, math) y Librerías Externas (pip)**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.2.%20Conceptos.md) | — |
+| [**3.3: Creación de Módulos Personalizados y Organización de Proyectos**](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.3.%20Conceptos.md) | — |
 | **—**| [3.3. Practica Final FFEOE](./RA3.%20Manejo%20de%20ficheros%20y%20uso%20de%20m%C3%B3dulos%20y%20librer%C3%ADas/3.3.%20Practica%20Final%20(FFEOE).md) |
